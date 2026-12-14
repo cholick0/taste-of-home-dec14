@@ -1,0 +1,4 @@
+Bounty: u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4
+"Taste of Home: One Line, One Trick", $2 gratis (entryFeeUsd null), opensAt 2026-12-13T09:17:03Z, deadline 15 Des 04:20 WIB, 1 tempat berbayar.
+Tugas: satu baris resep rumahan: nama hidangan + satu trik yang membuatnya terasa seperti masakan rumah. Judge: mouth-watering dulu, lalu humor, lalu spesifik+doable. Hindari klise generik; detail sensorik spesifik.
+Build saja, jangan bundle/check/submit (parent yang submit). Repo baru sesudah opensAt, main.ts Node 22, README 3 badge slug penuh, LICENSE SPDX MIT baris 1, homepage+topics, commit+push HEAD==origin/main, tes 2 run byte-identical folder output sudah ada.
